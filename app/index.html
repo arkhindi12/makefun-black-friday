@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111418">
+<link rel="icon" href="data:,">
+<title>DealDrop — Real Black Friday Deal Finder</title>
+<meta name="description" content="24 real Black Friday deals, checked 23–28 Nov 2026 at Amazon, Best Buy, Target and Walmart. Search, filter and compare — no sign-up, no tracking.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="eyebrow">Black Friday 2026 · checked 23–28 Nov 2026</p>
+  <h1>DealDrop</h1>
+  <p class="tagline">Real Black Friday deals, checked by hand. No inflated “was” prices — every usual price is labelled, every check time is shown.</p>
+  <dl class="stats" id="stats" aria-label="Deal summary"></dl>
+  <p class="insight" id="insight"></p>
+  <p class="how">How we check: every price read at the store or a deals source naming the store. Check time shown on each deal. Best Buy usual prices are labelled “comparable value”.</p>
+</header>
+
+<main>
+  <section class="compare" id="compare" aria-label="Same product, several stores"></section>
+
+  <section class="toolbar" id="toolbar" aria-label="Search and filter deals">
+    <div class="toolbar-row">
+      <label class="search-label">Search
+        <input type="search" id="search" placeholder="Search deals, stores…" autocomplete="off">
+      </label>
+      <label>Store
+        <select id="store">
+          <option value="All">All stores</option>
+          <option>Amazon</option>
+          <option>Best Buy</option>
+          <option>Target</option>
+          <option>Walmart</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="pct">Biggest % off</option>
+          <option value="saving">Biggest $ saving</option>
+          <option value="low">Lowest sale price</option>
+          <option value="high">Highest sale price</option>
+        </select>
+      </label>
+    </div>
+    <div class="toolbar-row chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+    <div class="toolbar-row chips" id="discount-chips" role="group" aria-label="Filter by discount">
+      <span class="chip-label">Discount:</span>
+      <button type="button" data-min="0" class="chip active" aria-pressed="true">Any</button>
+      <button type="button" data-min="20" class="chip" aria-pressed="false">≥ 20%</button>
+      <button type="button" data-min="40" class="chip" aria-pressed="false">≥ 40%</button>
+      <button type="button" data-min="50" class="chip" aria-pressed="false">≥ 50%</button>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </section>
+
+  <section class="deals" id="deals" aria-label="Deals"></section>
+  <div class="empty" id="empty" hidden>
+    <p>No deals match — try a different search or filter.</p>
+    <button type="button" id="clear">Clear filters</button>
+  </div>
+</main>
+
+<footer>
+  <p>Prices checked 23–28 Nov 2026 (WIB). Prices may change — check the store link before buying. Best Buy “usual” prices are Best Buy comparable values, not yesterday’s selling price.</p>
+  <p>Sale windows: Amazon 19–30 Nov · Best Buy ends 28 Nov · Walmart 23–29 Nov · Target 22–29 Nov.</p>
+  <p>DealDrop is an independent deal finder, not affiliated with Amazon, Best Buy, Target or Walmart.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>

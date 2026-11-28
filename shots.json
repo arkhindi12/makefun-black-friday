@@ -1,0 +1,34 @@
+[
+    {
+        "file": "1-deals.jpg",
+        "path": "#/",
+        "viewport": {
+            "height": 800,
+            "width": 1280
+        }
+    },
+    {
+        "file": "2-deal.jpg",
+        "path": "#/?category=Audio&minDiscount=40",
+        "viewport": {
+            "height": 800,
+            "width": 1280
+        }
+    },
+    {
+        "file": "3-deal-phone.jpg",
+        "path": "#/",
+        "viewport": {
+            "height": 844,
+            "width": 390
+        }
+    },
+    {
+        "file": "4-compare.jpg",
+        "path": "#/compare",
+        "viewport": {
+            "height": 800,
+            "width": 1280
+        }
+    }
+]
